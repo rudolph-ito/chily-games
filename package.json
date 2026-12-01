@@ -5,8 +5,8 @@
     "prettier": "prettier '**/*.{js,ts,html,scss}'"
   },
   "devDependencies": {
-    "@eslint/js": "9.32.0",
-    "eslint": "9.32.0",
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-import": "2.32.0",
     "foreman": "3.0.1",
